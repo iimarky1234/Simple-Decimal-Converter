@@ -7,7 +7,7 @@ def CONVERT(NUM: int,OPTION: int) -> str:
     HEX_ALPHABET = {10:'A', 11:'B', 12:'C', 13:'D', 14:'E', 15:'F'}
     while (NUM > 0):
         REMAINDER = NUM % DIVISOR[OPTION]
-        CHECK_OPTION = HEX_ALPHABET[REMAINDER] if (REMAINDER >=10 and X == 2) else str(REMAINDER) #Check for HEX
+        CHECK_OPTION = HEX_ALPHABET[REMAINDER] if (REMAINDER >=10 and OPTION == 2) else str(REMAINDER) #Check for HEX
         RESULT = CHECK_OPTION + RESULT
         NUM //= DIVISOR[OPTION]
     return f"{OPTIONS[OPTION]}: {RESULT}"
